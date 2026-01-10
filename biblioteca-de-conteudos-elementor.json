@@ -1,0 +1,1978 @@
+{
+  "title": "Biblioteca de Conteudos - Sales Page",
+  "type": "page",
+  "version": "0.4",
+  "page_settings": {
+    "custom_css": ".biblioteca-page { font-family: 'Poppins', sans-serif; } .highlight-text { color: #8B4513; } .cta-button { transition: all 0.3s ease; } .cta-button:hover { transform: scale(1.05); }"
+  },
+  "content": [
+    {
+      "id": "section-header",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "content_width": {
+          "unit": "px",
+          "size": 1140
+        },
+        "min_height": {
+          "unit": "vh",
+          "size": 100
+        },
+        "background_background": "classic",
+        "background_color": "#FDFBF7",
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "20",
+          "bottom": "80",
+          "left": "20",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "40",
+          "right": "15",
+          "bottom": "40",
+          "left": "15",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "col-header-image",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 45,
+            "_inline_size_mobile": 100
+          },
+          "elements": [
+            {
+              "id": "header-image",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "{{IMAGEM_CASAL_TABLET}}",
+                  "alt": "Iza e Danilo - Biblioteca de Conteudos"
+                },
+                "image_size": "full",
+                "align": "center",
+                "width": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": "20",
+                  "right": "20",
+                  "bottom": "20",
+                  "left": "20",
+                  "isLinked": true
+                },
+                "box_shadow_box_shadow_type": "yes",
+                "box_shadow_box_shadow": {
+                  "horizontal": 0,
+                  "vertical": 20,
+                  "blur": 40,
+                  "spread": 0,
+                  "color": "rgba(0,0,0,0.15)"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "col-header-content",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 55,
+            "_inline_size_mobile": 100,
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "60",
+              "isLinked": false
+            },
+            "padding_mobile": {
+              "unit": "px",
+              "top": "30",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "header-badge",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style=\"display: inline-block; background: linear-gradient(135deg, #8B4513, #D2691E); color: white; padding: 8px 20px; border-radius: 50px; font-size: 14px; font-weight: 500; letter-spacing: 1px; text-transform: uppercase;\">Assinatura mensal \u2014 cancele quando quiser</p>",
+                "align": "left",
+                "align_mobile": "center"
+              }
+            },
+            {
+              "id": "header-subtitle",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Conte\u00fado estrat\u00e9gico escrito por quem entende de professor de idiomas. Adaptado por voc\u00ea em minutos.",
+                "size": "default",
+                "header_size": "h2",
+                "align": "left",
+                "align_mobile": "center",
+                "title_color": "#5C4033",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 22
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 18
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.5
+                }
+              }
+            },
+            {
+              "id": "header-spacer-1",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 20
+                }
+              }
+            },
+            {
+              "id": "header-title",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "A assinatura mensal com tudo que voc\u00ea precisa pra criar conte\u00fado que atrai aluno \u2014 sem perder horas no Canva nem parecer um rob\u00f4 do ChatGPT.",
+                "size": "default",
+                "header_size": "h1",
+                "align": "left",
+                "align_mobile": "center",
+                "title_color": "#2C1810",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 42
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 28
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.3
+                }
+              }
+            },
+            {
+              "id": "header-spacer-2",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 30
+                }
+              }
+            },
+            {
+              "id": "header-button",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "QUERO ASSINAR AGORA",
+                "link": {
+                  "url": "#pricing",
+                  "is_external": false,
+                  "nofollow": false
+                },
+                "align": "left",
+                "align_mobile": "center",
+                "size": "lg",
+                "button_type": "default",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 16
+                },
+                "typography_font_weight": "700",
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 1
+                },
+                "background_color": "#8B4513",
+                "button_text_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "50",
+                  "right": "50",
+                  "bottom": "50",
+                  "left": "50",
+                  "isLinked": true
+                },
+                "button_padding": {
+                  "unit": "px",
+                  "top": "18",
+                  "right": "40",
+                  "bottom": "18",
+                  "left": "40",
+                  "isLinked": false
+                },
+                "hover_color": "#FFFFFF",
+                "button_background_hover_color": "#5C4033",
+                "button_hover_box_shadow_box_shadow_type": "yes",
+                "button_hover_box_shadow_box_shadow": {
+                  "horizontal": 0,
+                  "vertical": 10,
+                  "blur": 30,
+                  "spread": 0,
+                  "color": "rgba(139, 69, 19, 0.4)"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-dor",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "content_width": {
+          "unit": "px",
+          "size": 900
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "padding": {
+          "unit": "px",
+          "top": "100",
+          "right": "20",
+          "bottom": "100",
+          "left": "20",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "60",
+          "right": "20",
+          "bottom": "60",
+          "left": "20",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "col-dor",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "dor-title",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Voc\u00ea estudou anos pra dar aula. N\u00e3o pra virar designer e redator nas horas vagas.",
+                "size": "default",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#2C1810",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 38
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 26
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.3
+                }
+              }
+            },
+            {
+              "id": "dor-spacer-1",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 30
+                }
+              }
+            },
+            {
+              "id": "dor-intro",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style=\"font-size: 18px; color: #5C4033; text-align: center; line-height: 1.7;\">Mas a\u00ed veio o Instagram. E junto com ele:</p>",
+                "align": "center"
+              }
+            },
+            {
+              "id": "dor-spacer-2",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 25
+                }
+              }
+            },
+            {
+              "id": "dor-list",
+              "elType": "widget",
+              "widgetType": "icon-list",
+              "settings": {
+                "icon_list": [
+                  {
+                    "text": "A press\u00e3o de postar com frequ\u00eancia",
+                    "selected_icon": {
+                      "value": "fas fa-arrow-right",
+                      "library": "fa-solid"
+                    }
+                  },
+                  {
+                    "text": "A culpa de ficar dias sem aparecer",
+                    "selected_icon": {
+                      "value": "fas fa-arrow-right",
+                      "library": "fa-solid"
+                    }
+                  },
+                  {
+                    "text": "As horas perdidas escolhendo fonte, cor, layout",
+                    "selected_icon": {
+                      "value": "fas fa-arrow-right",
+                      "library": "fa-solid"
+                    }
+                  },
+                  {
+                    "text": "O medo de parecer igual a todo mundo",
+                    "selected_icon": {
+                      "value": "fas fa-arrow-right",
+                      "library": "fa-solid"
+                    }
+                  },
+                  {
+                    "text": "O ChatGPT que at\u00e9 ajuda, mas entrega aquele texto gen\u00e9rico que poderia ser de qualquer um",
+                    "selected_icon": {
+                      "value": "fas fa-arrow-right",
+                      "library": "fa-solid"
+                    }
+                  }
+                ],
+                "space_between": {
+                  "unit": "px",
+                  "size": 15
+                },
+                "icon_color": "#8B4513",
+                "icon_size": {
+                  "unit": "px",
+                  "size": 14
+                },
+                "text_color": "#5C4033",
+                "text_typography_typography": "custom",
+                "text_typography_font_size": {
+                  "unit": "px",
+                  "size": 18
+                },
+                "text_typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 16
+                }
+              }
+            },
+            {
+              "id": "dor-spacer-3",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 40
+                }
+              }
+            },
+            {
+              "id": "dor-conclusion",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style=\"font-size: 20px; color: #2C1810; text-align: center; line-height: 1.7;\"><strong>Voc\u00ea sabe dar aula. Nisso voc\u00ea \u00e9 excelente.</strong></p><p style=\"font-size: 20px; color: #8B4513; text-align: center; line-height: 1.7; margin-top: 10px;\">O problema \u00e9 que <em>ningu\u00e9m te ensinou a criar conte\u00fado que atrai aluno.</em></p>",
+                "align": "center"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-autoridade",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "content_width": {
+          "unit": "px",
+          "size": 1140
+        },
+        "background_background": "classic",
+        "background_color": "#F5F0E8",
+        "padding": {
+          "unit": "px",
+          "top": "100",
+          "right": "20",
+          "bottom": "100",
+          "left": "20",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "60",
+          "right": "20",
+          "bottom": "60",
+          "left": "20",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "col-autoridade-img",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 45,
+            "_inline_size_mobile": 100
+          },
+          "elements": [
+            {
+              "id": "autoridade-image",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "{{IMAGEM_CASAL_MESA}}",
+                  "alt": "Iza e Danilo - Especialistas em Professores de Idiomas"
+                },
+                "image_size": "full",
+                "align": "center",
+                "width": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": "20",
+                  "right": "20",
+                  "bottom": "20",
+                  "left": "20",
+                  "isLinked": true
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "col-autoridade-text",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 55,
+            "_inline_size_mobile": 100,
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "50",
+              "isLinked": false
+            },
+            "padding_mobile": {
+              "unit": "px",
+              "top": "30",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "autoridade-title",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "A gente j\u00e1 mentorou mais de 150 professores de idiomas.",
+                "size": "default",
+                "header_size": "h2",
+                "align": "left",
+                "align_mobile": "center",
+                "title_color": "#2C1810",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 34
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 26
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.3
+                }
+              }
+            },
+            {
+              "id": "autoridade-spacer-1",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 20
+                }
+              }
+            },
+            {
+              "id": "autoridade-text",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style=\"font-size: 18px; color: #5C4033; line-height: 1.8;\">E ouviu de quase todos a mesma coisa:</p><p style=\"font-size: 20px; color: #8B4513; font-style: italic; line-height: 1.8; margin: 20px 0; padding-left: 20px; border-left: 3px solid #8B4513;\">\u201cEu sei dar aula. Mas quando sento pra criar conte\u00fado, travo.\u201d</p><p style=\"font-size: 18px; color: #5C4033; line-height: 1.8;\"><strong>A Biblioteca nasceu dessa dor.</strong></p><p style=\"font-size: 18px; color: #5C4033; line-height: 1.8; margin-top: 15px;\">N\u00e3o somos uma ag\u00eancia de marketing gen\u00e9rica vendendo template.</p><p style=\"font-size: 18px; color: #5C4033; line-height: 1.8; margin-top: 15px;\">Somos <strong>especialistas em professores de idiomas</strong> criando conte\u00fado pra professores de idiomas.</p><p style=\"font-size: 18px; color: #5C4033; line-height: 1.8; margin-top: 15px;\">Cada carrossel, cada gancho, cada exemplo \u2014 foi pensado pra realidade de quem ensina l\u00ednguas, atrai alunos pelo Instagram e precisa se diferenciar num mar de perfis parecidos.</p>",
+                "align": "left",
+                "align_mobile": "center"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-diferencial",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "content_width": {
+          "unit": "px",
+          "size": 900
+        },
+        "background_background": "classic",
+        "background_color": "#2C1810",
+        "padding": {
+          "unit": "px",
+          "top": "100",
+          "right": "20",
+          "bottom": "100",
+          "left": "20",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "60",
+          "right": "20",
+          "bottom": "60",
+          "left": "20",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "col-diferencial",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "diferencial-title",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Por que n\u00e3o entregamos conte\u00fado 100% pronto?",
+                "size": "default",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#FFFFFF",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 38
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 26
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.3
+                }
+              }
+            },
+            {
+              "id": "diferencial-spacer-1",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 30
+                }
+              }
+            },
+            {
+              "id": "diferencial-text",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style=\"font-size: 18px; color: #E8DFD0; line-height: 1.8; text-align: center;\">Porque conte\u00fado pronto pra copiar e colar \u00e9 o que todo mundo j\u00e1 faz.</p><p style=\"font-size: 18px; color: #E8DFD0; line-height: 1.8; text-align: center; margin-top: 15px;\">E \u00e9 por isso que o Instagram de professor de idiomas t\u00e1 cheio de posts iguais \u2014 gen\u00e9ricos, sem personalidade, que n\u00e3o conectam com ningu\u00e9m.</p>",
+                "align": "center"
+              }
+            },
+            {
+              "id": "diferencial-spacer-2",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 30
+                }
+              }
+            },
+            {
+              "id": "diferencial-highlight",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style=\"background: rgba(139, 69, 19, 0.3); padding: 30px; border-radius: 15px; border-left: 4px solid #D2691E;\"><p style=\"font-size: 20px; color: #FFFFFF; line-height: 1.8;\"><strong>A Biblioteca te entrega conte\u00fado semi-pronto:</strong> a estrutura estrat\u00e9gica que funciona, os ganchos que prendem aten\u00e7\u00e3o, a l\u00f3gica de persuas\u00e3o que converte.</p><p style=\"font-size: 20px; color: #D2691E; line-height: 1.8; margin-top: 15px;\">Voc\u00ea adiciona o que nenhum template consegue fabricar: <em>sua hist\u00f3ria, seu m\u00e9todo, seus alunos.</em></p></div>",
+                "align": "center"
+              }
+            },
+            {
+              "id": "diferencial-spacer-3",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 30
+                }
+              }
+            },
+            {
+              "id": "diferencial-result",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Resultado? Conte\u00fado que parece aut\u00eantico. Porque \u00e9.",
+                "size": "default",
+                "header_size": "h3",
+                "align": "center",
+                "title_color": "#D2691E",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 26
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 22
+                },
+                "typography_font_weight": "600",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.4
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-oquevocerecebe",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "content_width": {
+          "unit": "px",
+          "size": 1140
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "padding": {
+          "unit": "px",
+          "top": "100",
+          "right": "20",
+          "bottom": "100",
+          "left": "20",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "60",
+          "right": "20",
+          "bottom": "60",
+          "left": "20",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "col-oquevocerecebe",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "oquevocerecebe-title",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Todo m\u00eas na sua Biblioteca:",
+                "size": "default",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#2C1810",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 38
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 28
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.3
+                }
+              }
+            },
+            {
+              "id": "oquevocerecebe-spacer-1",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 50
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-beneficios-grid",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "content_width": {
+          "unit": "px",
+          "size": 1140
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "20",
+          "bottom": "80",
+          "left": "20",
+          "isLinked": false
+        },
+        "gap": "extended"
+      },
+      "elements": [
+        {
+          "id": "col-beneficio-1",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 50,
+            "_inline_size_mobile": 100
+          },
+          "elements": [
+            {
+              "id": "beneficio-1-box",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style=\"background: #FDFBF7; padding: 35px; border-radius: 20px; height: 100%; border: 1px solid #E8DFD0;\"><h3 style=\"color: #2C1810; font-size: 22px; font-weight: 700; margin-bottom: 15px;\">8 Roteiros de Carross\u00e9is Estrat\u00e9gicos</h3><p style=\"color: #5C4033; font-size: 16px; line-height: 1.7;\">Escritos por especialistas que entendem a realidade de quem d\u00e1 aula de idiomas. A estrutura, os ganchos, a l\u00f3gica de persuas\u00e3o \u2014 tudo pensado. Voc\u00ea s\u00f3 adiciona seus exemplos.</p></div>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "col-beneficio-2",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 50,
+            "_inline_size_mobile": 100
+          },
+          "elements": [
+            {
+              "id": "beneficio-2-box",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style=\"background: #FDFBF7; padding: 35px; border-radius: 20px; height: 100%; border: 1px solid #E8DFD0;\"><h3 style=\"color: #2C1810; font-size: 22px; font-weight: 700; margin-bottom: 15px;\">Packs de Design Profissional no Canva</h3><p style=\"color: #5C4033; font-size: 16px; line-height: 1.7;\">Criados por designers, n\u00e3o por IA. Templates prontos pra voc\u00ea adaptar com suas cores e fontes \u2014 fica com a sua cara em minutos. <strong>(Funciona no Canva gratuito.)</strong></p></div>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "col-beneficio-3",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 50,
+            "_inline_size_mobile": 100
+          },
+          "elements": [
+            {
+              "id": "beneficio-3-box",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style=\"background: #FDFBF7; padding: 35px; border-radius: 20px; height: 100%; border: 1px solid #E8DFD0;\"><h3 style=\"color: #2C1810; font-size: 22px; font-weight: 700; margin-bottom: 15px;\">Guias de Contextualiza\u00e7\u00e3o de Prompts</h3><p style=\"color: #5C4033; font-size: 16px; line-height: 1.7;\">O segredo pra usar IA sem parecer rob\u00f4. Te ensinamos a alimentar o ChatGPT com o contexto certo pra ele escrever no seu tom \u2014 n\u00e3o no modo gen\u00e9rico padr\u00e3o.</p></div>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "col-beneficio-4",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 50,
+            "_inline_size_mobile": 100
+          },
+          "elements": [
+            {
+              "id": "beneficio-4-box",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style=\"background: #FDFBF7; padding: 35px; border-radius: 20px; height: 100%; border: 1px solid #E8DFD0;\"><h3 style=\"color: #2C1810; font-size: 22px; font-weight: 700; margin-bottom: 15px;\">Prompts Calibrados pra Cada Carrossel</h3><p style=\"color: #5C4033; font-size: 16px; line-height: 1.7;\">Prontos pra usar. J\u00e1 com as instru\u00e7\u00f5es certas pra IA capturar sua voz e entregar texto que voc\u00ea s\u00f3 revisa e posta.</p></div>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "col-beneficio-5",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "beneficio-5-box",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style=\"background: linear-gradient(135deg, #8B4513, #D2691E); padding: 35px; border-radius: 20px; text-align: center;\"><h3 style=\"color: #FFFFFF; font-size: 22px; font-weight: 700; margin-bottom: 15px;\">Conte\u00fados Sazonais</h3><p style=\"color: #FDFBF7; font-size: 16px; line-height: 1.7;\">Datas importantes, tend\u00eancias do momento, ganchos de timing \u2014 voc\u00ea n\u00e3o precisa ficar ca\u00e7ando ideia.</p></div>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-bonus",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "content_width": {
+          "unit": "px",
+          "size": 1140
+        },
+        "background_background": "classic",
+        "background_color": "#F5F0E8",
+        "padding": {
+          "unit": "px",
+          "top": "100",
+          "right": "20",
+          "bottom": "100",
+          "left": "20",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "60",
+          "right": "20",
+          "bottom": "60",
+          "left": "20",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "col-bonus-header",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "bonus-title",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "B\u00f4nus exclusivos pra assinantes:",
+                "size": "default",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#2C1810",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 38
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 28
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.3
+                }
+              }
+            },
+            {
+              "id": "bonus-spacer-1",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 50
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-bonus-grid",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "content_width": {
+          "unit": "px",
+          "size": 1140
+        },
+        "background_background": "classic",
+        "background_color": "#F5F0E8",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "20",
+          "bottom": "80",
+          "left": "20",
+          "isLinked": false
+        },
+        "gap": "extended"
+      },
+      "elements": [
+        {
+          "id": "col-bonus-1",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 50,
+            "_inline_size_mobile": 100
+          },
+          "elements": [
+            {
+              "id": "bonus-1-box",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style=\"background: #FFFFFF; padding: 35px; border-radius: 20px; height: 100%; box-shadow: 0 10px 30px rgba(0,0,0,0.08);\"><span style=\"font-size: 30px;\">🎁</span><h3 style=\"color: #2C1810; font-size: 20px; font-weight: 700; margin: 15px 0;\">Conte\u00fados pra Fixados do Instagram</h3><p style=\"color: #5C4033; font-size: 15px; line-height: 1.7;\">Os posts que ficam no topo do seu perfil precisam ser estrat\u00e9gicos. Voc\u00ea recebe modelos prontos pra criar fixados que convertem visitante em seguidor \u2014 e seguidor em aluno.</p></div>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "col-bonus-2",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 50,
+            "_inline_size_mobile": 100
+          },
+          "elements": [
+            {
+              "id": "bonus-2-box",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style=\"background: #FFFFFF; padding: 35px; border-radius: 20px; height: 100%; box-shadow: 0 10px 30px rgba(0,0,0,0.08);\"><span style=\"font-size: 30px;\">🎁</span><h3 style=\"color: #2C1810; font-size: 20px; font-weight: 700; margin: 15px 0;\">Conte\u00fados pra Destaques</h3><p style=\"color: #5C4033; font-size: 15px; line-height: 1.7;\">Capas + estrutura de conte\u00fado pros seus destaques. Pra quem visita seu perfil entender em segundos quem voc\u00ea \u00e9 e como voc\u00ea pode ajudar.</p></div>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "col-bonus-3",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 50,
+            "_inline_size_mobile": 100
+          },
+          "elements": [
+            {
+              "id": "bonus-3-box",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style=\"background: #FFFFFF; padding: 35px; border-radius: 20px; height: 100%; box-shadow: 0 10px 30px rgba(0,0,0,0.08);\"><span style=\"font-size: 30px;\">🎁</span><h3 style=\"color: #2C1810; font-size: 20px; font-weight: 700; margin: 15px 0;\">Banco de Ganchos Virais</h3><p style=\"color: #5C4033; font-size: 15px; line-height: 1.7;\">+50 ganchos de abertura testados pra carross\u00e9is de professores de idiomas.</p></div>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "col-bonus-4",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 50,
+            "_inline_size_mobile": 100
+          },
+          "elements": [
+            {
+              "id": "bonus-4-box",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style=\"background: #FFFFFF; padding: 35px; border-radius: 20px; height: 100%; box-shadow: 0 10px 30px rgba(0,0,0,0.08);\"><span style=\"font-size: 30px;\">🎁</span><h3 style=\"color: #2C1810; font-size: 20px; font-weight: 700; margin: 15px 0;\">Checklist Anti-IA</h3><p style=\"color: #5C4033; font-size: 15px; line-height: 1.7;\">Lista de palavras e estruturas pra eliminar do seu texto antes de postar. Pra nunca mais parecer gen\u00e9rico.</p></div>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-transformacao",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "content_width": {
+          "unit": "px",
+          "size": 1140
+        },
+        "background_background": "classic",
+        "background_color": "#FDFBF7",
+        "padding": {
+          "unit": "px",
+          "top": "100",
+          "right": "20",
+          "bottom": "100",
+          "left": "20",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "60",
+          "right": "20",
+          "bottom": "60",
+          "left": "20",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "col-transformacao-img",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 45,
+            "_inline_size_mobile": 100
+          },
+          "elements": [
+            {
+              "id": "transformacao-image",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "{{IMAGEM_CASAL_ABRACO}}",
+                  "alt": "Iza e Danilo"
+                },
+                "image_size": "full",
+                "align": "center",
+                "width": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": "20",
+                  "right": "20",
+                  "bottom": "20",
+                  "left": "20",
+                  "isLinked": true
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "col-transformacao-text",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 55,
+            "_inline_size_mobile": 100,
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "50",
+              "isLinked": false
+            },
+            "padding_mobile": {
+              "unit": "px",
+              "top": "30",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "transformacao-title",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Imagine:",
+                "size": "default",
+                "header_size": "h2",
+                "align": "left",
+                "align_mobile": "center",
+                "title_color": "#2C1810",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 38
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 28
+                },
+                "typography_font_weight": "700"
+              }
+            },
+            {
+              "id": "transformacao-spacer-1",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 25
+                }
+              }
+            },
+            {
+              "id": "transformacao-list",
+              "elType": "widget",
+              "widgetType": "icon-list",
+              "settings": {
+                "icon_list": [
+                  {
+                    "text": "Abrir o Canva j\u00e1 sabendo exatamente o que postar",
+                    "selected_icon": {
+                      "value": "fas fa-arrow-right",
+                      "library": "fa-solid"
+                    }
+                  },
+                  {
+                    "text": "Ter o roteiro pronto e s\u00f3 precisar encaixar seus exemplos",
+                    "selected_icon": {
+                      "value": "fas fa-arrow-right",
+                      "library": "fa-solid"
+                    }
+                  },
+                  {
+                    "text": "Usar IA como assistente, n\u00e3o como muleta",
+                    "selected_icon": {
+                      "value": "fas fa-arrow-right",
+                      "library": "fa-solid"
+                    }
+                  },
+                  {
+                    "text": "Gastar 20 minutos por carrossel, n\u00e3o 2 horas",
+                    "selected_icon": {
+                      "value": "fas fa-arrow-right",
+                      "library": "fa-solid"
+                    }
+                  },
+                  {
+                    "text": "Postar conte\u00fado que nenhum outro professor poderia ter escrito \u2014 porque veio de voc\u00ea",
+                    "selected_icon": {
+                      "value": "fas fa-arrow-right",
+                      "library": "fa-solid"
+                    }
+                  }
+                ],
+                "space_between": {
+                  "unit": "px",
+                  "size": 18
+                },
+                "icon_color": "#8B4513",
+                "icon_size": {
+                  "unit": "px",
+                  "size": 16
+                },
+                "text_color": "#5C4033",
+                "text_typography_typography": "custom",
+                "text_typography_font_size": {
+                  "unit": "px",
+                  "size": 18
+                },
+                "text_typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 16
+                },
+                "text_typography_line_height": {
+                  "unit": "em",
+                  "size": 1.6
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-praqueme",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "content_width": {
+          "unit": "px",
+          "size": 1140
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "padding": {
+          "unit": "px",
+          "top": "100",
+          "right": "20",
+          "bottom": "100",
+          "left": "20",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "60",
+          "right": "20",
+          "bottom": "60",
+          "left": "20",
+          "isLinked": false
+        },
+        "gap": "extended"
+      },
+      "elements": [
+        {
+          "id": "col-praqueme",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 50,
+            "_inline_size_mobile": 100
+          },
+          "elements": [
+            {
+              "id": "praqueme-box",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style=\"background: #E8F5E9; padding: 40px; border-radius: 20px; height: 100%;\"><h3 style=\"color: #2C1810; font-size: 26px; font-weight: 700; margin-bottom: 25px;\">A Biblioteca \u00e9 pra voc\u00ea se:</h3><ul style=\"list-style: none; padding: 0; margin: 0;\"><li style=\"color: #5C4033; font-size: 16px; line-height: 1.8; margin-bottom: 12px; padding-left: 25px; position: relative;\"><span style=\"position: absolute; left: 0; color: #4CAF50;\">→</span> D\u00e1 aula de idiomas (qualquer l\u00edngua) e usa o Instagram pra atrair alunos</li><li style=\"color: #5C4033; font-size: 16px; line-height: 1.8; margin-bottom: 12px; padding-left: 25px; position: relative;\"><span style=\"position: absolute; left: 0; color: #4CAF50;\">→</span> Perde tempo demais criando conte\u00fado ou simplesmente n\u00e3o cria</li><li style=\"color: #5C4033; font-size: 16px; line-height: 1.8; margin-bottom: 12px; padding-left: 25px; position: relative;\"><span style=\"position: absolute; left: 0; color: #4CAF50;\">→</span> J\u00e1 tentou usar ChatGPT mas o resultado ficou gen\u00e9rico</li><li style=\"color: #5C4033; font-size: 16px; line-height: 1.8; margin-bottom: 12px; padding-left: 25px; position: relative;\"><span style=\"position: absolute; left: 0; color: #4CAF50;\">→</span> Quer estrutura e dire\u00e7\u00e3o, mas n\u00e3o quer perder sua autenticidade</li><li style=\"color: #5C4033; font-size: 16px; line-height: 1.8; padding-left: 25px; position: relative;\"><span style=\"position: absolute; left: 0; color: #4CAF50;\">→</span> Prefere investir energia em dar aula, n\u00e3o em ser criador de conte\u00fado</li></ul></div>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "col-praquemnaoe",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 50,
+            "_inline_size_mobile": 100
+          },
+          "elements": [
+            {
+              "id": "praquemnaoe-box",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style=\"background: #FFEBEE; padding: 40px; border-radius: 20px; height: 100%;\"><h3 style=\"color: #2C1810; font-size: 26px; font-weight: 700; margin-bottom: 25px;\">A Biblioteca n\u00e3o \u00e9 pra voc\u00ea se:</h3><ul style=\"list-style: none; padding: 0; margin: 0;\"><li style=\"color: #5C4033; font-size: 16px; line-height: 1.8; margin-bottom: 12px; padding-left: 25px; position: relative;\"><span style=\"position: absolute; left: 0; color: #E53935;\">→</span> Quer conte\u00fado 100% pronto pra copiar e colar (n\u00e3o \u00e9 assim que funciona)</li><li style=\"color: #5C4033; font-size: 16px; line-height: 1.8; margin-bottom: 12px; padding-left: 25px; position: relative;\"><span style=\"position: absolute; left: 0; color: #E53935;\">→</span> N\u00e3o t\u00e1 disposta a investir 20-30 minutos personalizando cada post</li><li style=\"color: #5C4033; font-size: 16px; line-height: 1.8; margin-bottom: 12px; padding-left: 25px; position: relative;\"><span style=\"position: absolute; left: 0; color: #E53935;\">→</span> Procura mentoria ou acompanhamento individual (isso \u00e9 outro produto)</li><li style=\"color: #5C4033; font-size: 16px; line-height: 1.8; padding-left: 25px; position: relative;\"><span style=\"position: absolute; left: 0; color: #E53935;\">→</span> Espera resultados sem colocar sua voz no conte\u00fado</li></ul></div>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-pricing",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "content_width": {
+          "unit": "px",
+          "size": 1140
+        },
+        "background_background": "classic",
+        "background_color": "#2C1810",
+        "padding": {
+          "unit": "px",
+          "top": "100",
+          "right": "20",
+          "bottom": "100",
+          "left": "20",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "60",
+          "right": "20",
+          "bottom": "60",
+          "left": "20",
+          "isLinked": false
+        },
+        "css_id": "pricing"
+      },
+      "elements": [
+        {
+          "id": "col-pricing-header",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "pricing-title",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Quanto custa?",
+                "size": "default",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#FFFFFF",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 42
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 32
+                },
+                "typography_font_weight": "700"
+              }
+            },
+            {
+              "id": "pricing-spacer-1",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 50
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-pricing-cards",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "content_width": {
+          "unit": "px",
+          "size": 1000
+        },
+        "background_background": "classic",
+        "background_color": "#2C1810",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "20",
+          "bottom": "80",
+          "left": "20",
+          "isLinked": false
+        },
+        "gap": "extended"
+      },
+      "elements": [
+        {
+          "id": "col-pricing-anual",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 55,
+            "_inline_size_mobile": 100
+          },
+          "elements": [
+            {
+              "id": "pricing-anual-card",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style=\"background: linear-gradient(135deg, #8B4513, #D2691E); padding: 40px; border-radius: 25px; position: relative; overflow: hidden;\"><div style=\"position: absolute; top: 20px; right: -30px; background: #FFD700; color: #2C1810; padding: 8px 40px; font-size: 12px; font-weight: 700; transform: rotate(45deg); text-transform: uppercase;\">Recomendado</div><h3 style=\"color: #FFFFFF; font-size: 28px; font-weight: 700; margin-bottom: 10px;\">Assinatura Anual</h3><div style=\"margin: 25px 0;\"><span style=\"color: #FFFFFF; font-size: 20px;\">12x de </span><span style=\"color: #FFFFFF; font-size: 48px; font-weight: 700;\">R$ 197</span></div><p style=\"color: #E8DFD0; font-size: 14px; margin-bottom: 25px;\">ou R$ 2.364 \u00e0 vista</p><ul style=\"list-style: none; padding: 0; margin: 0 0 30px 0;\"><li style=\"color: #FFFFFF; font-size: 15px; line-height: 2; padding-left: 25px; position: relative;\"><span style=\"position: absolute; left: 0;\">→</span> 12 meses de acesso completo</li><li style=\"color: #FFFFFF; font-size: 15px; line-height: 2; padding-left: 25px; position: relative;\"><span style=\"position: absolute; left: 0;\">→</span> 8 carross\u00e9is novos todo m\u00eas</li><li style=\"color: #FFFFFF; font-size: 15px; line-height: 2; padding-left: 25px; position: relative;\"><span style=\"position: absolute; left: 0;\">→</span> Packs de design profissional</li><li style=\"color: #FFFFFF; font-size: 15px; line-height: 2; padding-left: 25px; position: relative;\"><span style=\"position: absolute; left: 0;\">→</span> Guias de contextualiza\u00e7\u00e3o de prompts</li><li style=\"color: #FFFFFF; font-size: 15px; line-height: 2; padding-left: 25px; position: relative;\"><span style=\"position: absolute; left: 0;\">→</span> Prompts de IA calibrados</li><li style=\"color: #FFFFFF; font-size: 15px; line-height: 2; padding-left: 25px; position: relative;\"><span style=\"position: absolute; left: 0;\">→</span> Conte\u00fados sazonais</li><li style=\"color: #FFD700; font-size: 15px; line-height: 2; padding-left: 25px; position: relative;\"><span style=\"position: absolute; left: 0;\">→</span> B\u00f4nus: Fixados + Destaques</li><li style=\"color: #FFD700; font-size: 15px; line-height: 2; padding-left: 25px; position: relative;\"><span style=\"position: absolute; left: 0;\">→</span> B\u00f4nus: Banco de Ganchos</li><li style=\"color: #FFD700; font-size: 15px; line-height: 2; padding-left: 25px; position: relative;\"><span style=\"position: absolute; left: 0;\">→</span> B\u00f4nus: Checklist Anti-IA</li><li style=\"color: #FFD700; font-size: 15px; line-height: 2; padding-left: 25px; position: relative; font-weight: 600;\"><span style=\"position: absolute; left: 0;\">→</span> Acesso ao acervo completo (meses anteriores)</li></ul><a href=\"#\" style=\"display: block; background: #FFFFFF; color: #8B4513; text-align: center; padding: 18px 30px; border-radius: 50px; font-size: 16px; font-weight: 700; text-decoration: none; text-transform: uppercase; letter-spacing: 1px; transition: all 0.3s ease;\">ASSINAR PLANO ANUAL</a></div>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "col-pricing-mensal",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 45,
+            "_inline_size_mobile": 100
+          },
+          "elements": [
+            {
+              "id": "pricing-mensal-card",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style=\"background: #FFFFFF; padding: 40px; border-radius: 25px;\"><h3 style=\"color: #2C1810; font-size: 28px; font-weight: 700; margin-bottom: 10px;\">Assinatura Mensal</h3><div style=\"margin: 25px 0;\"><span style=\"color: #2C1810; font-size: 48px; font-weight: 700;\">R$ 247</span><span style=\"color: #5C4033; font-size: 18px;\">/m\u00eas</span></div><ul style=\"list-style: none; padding: 0; margin: 0 0 30px 0;\"><li style=\"color: #5C4033; font-size: 15px; line-height: 2; padding-left: 25px; position: relative;\"><span style=\"position: absolute; left: 0; color: #8B4513;\">→</span> Acesso m\u00eas a m\u00eas</li><li style=\"color: #5C4033; font-size: 15px; line-height: 2; padding-left: 25px; position: relative;\"><span style=\"position: absolute; left: 0; color: #8B4513;\">→</span> Tudo do plano anual</li><li style=\"color: #5C4033; font-size: 15px; line-height: 2; padding-left: 25px; position: relative;\"><span style=\"position: absolute; left: 0; color: #8B4513;\">→</span> Cancele quando quiser</li></ul><a href=\"#\" style=\"display: block; background: #2C1810; color: #FFFFFF; text-align: center; padding: 18px 30px; border-radius: 50px; font-size: 16px; font-weight: 700; text-decoration: none; text-transform: uppercase; letter-spacing: 1px; transition: all 0.3s ease;\">ASSINAR PLANO MENSAL</a></div>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-objecao-ia",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "content_width": {
+          "unit": "px",
+          "size": 900
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "padding": {
+          "unit": "px",
+          "top": "100",
+          "right": "20",
+          "bottom": "50",
+          "left": "20",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "60",
+          "right": "20",
+          "bottom": "30",
+          "left": "20",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "col-objecao-ia",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "objecao-ia-title",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "\"Mas eu j\u00e1 uso ChatGPT...\"",
+                "size": "default",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#2C1810",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 34
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 26
+                },
+                "typography_font_weight": "700",
+                "typography_font_style": "italic"
+              }
+            },
+            {
+              "id": "objecao-ia-spacer",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 25
+                }
+              }
+            },
+            {
+              "id": "objecao-ia-text",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style=\"font-size: 18px; color: #5C4033; line-height: 1.8; text-align: center;\"><strong>Usar ChatGPT \u00e9 f\u00e1cil. Usar bem \u00e9 outra hist\u00f3ria.</strong></p><p style=\"font-size: 18px; color: #5C4033; line-height: 1.8; text-align: center; margin-top: 15px;\">A maioria dos professores joga um comando gen\u00e9rico e recebe um texto gen\u00e9rico. Resultado: todo mundo postando a mesma coisa com palavras diferentes.</p><p style=\"font-size: 18px; color: #5C4033; line-height: 1.8; text-align: center; margin-top: 15px;\">Na Biblioteca, voc\u00ea aprende a <strong>contextualizar seus prompts</strong> \u2014 a dar pra IA as informa\u00e7\u00f5es certas sobre voc\u00ea, seu m\u00e9todo, seus alunos, seu jeito de falar.</p><p style=\"font-size: 20px; color: #8B4513; line-height: 1.8; text-align: center; margin-top: 20px; font-weight: 600;\">Isso muda tudo.</p><p style=\"font-size: 18px; color: #5C4033; line-height: 1.8; text-align: center; margin-top: 15px;\">O texto que sai n\u00e3o \u00e9 \u201cum post sobre aprender ingl\u00eas\u201d. \u00c9 um post que <em>s\u00f3 voc\u00ea</em> poderia ter escrito.</p>",
+                "align": "center"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-objecao-design",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "content_width": {
+          "unit": "px",
+          "size": 900
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "padding": {
+          "unit": "px",
+          "top": "50",
+          "right": "20",
+          "bottom": "100",
+          "left": "20",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "30",
+          "right": "20",
+          "bottom": "60",
+          "left": "20",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "col-objecao-design",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "objecao-design-title",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "\"E se eu n\u00e3o sei mexer no Canva?\"",
+                "size": "default",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#2C1810",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 34
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 26
+                },
+                "typography_font_weight": "700",
+                "typography_font_style": "italic"
+              }
+            },
+            {
+              "id": "objecao-design-spacer",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 25
+                }
+              }
+            },
+            {
+              "id": "objecao-design-text",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style=\"font-size: 18px; color: #5C4033; line-height: 1.8; text-align: center;\">Nossos packs s\u00e3o feitos por <strong>designers profissionais</strong>, mas pensados pra quem n\u00e3o \u00e9 designer.</p><p style=\"font-size: 18px; color: #5C4033; line-height: 1.8; text-align: center; margin-top: 15px;\">Voc\u00ea abre, troca o texto, ajusta as cores pro seu padr\u00e3o se quiser, e pronto. <strong>15 minutos no m\u00e1ximo.</strong></p><p style=\"font-size: 18px; color: #8B4513; line-height: 1.8; text-align: center; margin-top: 15px; font-weight: 600;\">E funciona no Canva gratuito \u2014 n\u00e3o precisa da vers\u00e3o Pro.</p>",
+                "align": "center"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-faq",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "content_width": {
+          "unit": "px",
+          "size": 900
+        },
+        "background_background": "classic",
+        "background_color": "#F5F0E8",
+        "padding": {
+          "unit": "px",
+          "top": "100",
+          "right": "20",
+          "bottom": "100",
+          "left": "20",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "60",
+          "right": "20",
+          "bottom": "60",
+          "left": "20",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "col-faq",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "faq-title",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Perguntas Frequentes",
+                "size": "default",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#2C1810",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 38
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 28
+                },
+                "typography_font_weight": "700"
+              }
+            },
+            {
+              "id": "faq-spacer",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 40
+                }
+              }
+            },
+            {
+              "id": "faq-accordion",
+              "elType": "widget",
+              "widgetType": "accordion",
+              "settings": {
+                "tabs": [
+                  {
+                    "tab_title": "Serve pra qualquer idioma?",
+                    "tab_content": "Sim. Os conte\u00fados funcionam pra professores de ingl\u00eas, espanhol, franc\u00eas, italiano, alem\u00e3o, portugu\u00eas pra estrangeiros, libras... Qualquer l\u00edngua."
+                  },
+                  {
+                    "tab_title": "Preciso ter Canva Pro?",
+                    "tab_content": "N\u00e3o. Todos os templates funcionam na vers\u00e3o gratuita."
+                  },
+                  {
+                    "tab_title": "Recebo acesso aos meses anteriores?",
+                    "tab_content": "Sim. Quem assina o plano anual tem acesso ao acervo completo."
+                  },
+                  {
+                    "tab_title": "Posso cancelar quando quiser?",
+                    "tab_content": "Sim. No plano mensal, voc\u00ea cancela a qualquer momento. No anual, voc\u00ea tem acesso garantido pelos 12 meses."
+                  },
+                  {
+                    "tab_title": "\u00c9 curso ou mentoria?",
+                    "tab_content": "Nem um nem outro. \u00c9 uma biblioteca de recursos pr\u00e1ticos. Voc\u00ea usa no seu ritmo, sem aulas pra assistir ou tarefas pra entregar."
+                  },
+                  {
+                    "tab_title": "E se eu tiver d\u00favidas?",
+                    "tab_content": "Pode mandar mensagem no Instagram que a gente responde."
+                  }
+                ],
+                "title_color": "#2C1810",
+                "title_background": "#FFFFFF",
+                "tab_active_color": "#8B4513",
+                "content_color": "#5C4033",
+                "border_color": "#E8DFD0",
+                "title_typography_typography": "custom",
+                "title_typography_font_size": {
+                  "unit": "px",
+                  "size": 18
+                },
+                "title_typography_font_weight": "600",
+                "content_typography_typography": "custom",
+                "content_typography_font_size": {
+                  "unit": "px",
+                  "size": 16
+                },
+                "content_typography_line_height": {
+                  "unit": "em",
+                  "size": 1.7
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-cta-final",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "content_width": {
+          "unit": "px",
+          "size": 900
+        },
+        "background_background": "classic",
+        "background_color": "#FDFBF7",
+        "padding": {
+          "unit": "px",
+          "top": "100",
+          "right": "20",
+          "bottom": "100",
+          "left": "20",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "60",
+          "right": "20",
+          "bottom": "60",
+          "left": "20",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "col-cta-final",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "cta-final-title",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Chega de sofrer pra criar conte\u00fado.",
+                "size": "default",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#2C1810",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 42
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 30
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.3
+                }
+              }
+            },
+            {
+              "id": "cta-final-spacer-1",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 20
+                }
+              }
+            },
+            {
+              "id": "cta-final-text",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style=\"font-size: 20px; color: #5C4033; line-height: 1.8; text-align: center;\">Voc\u00ea tem aula pra dar, aluno pra atender, vida pra viver.</p><p style=\"font-size: 22px; color: #8B4513; line-height: 1.8; text-align: center; margin-top: 15px; font-weight: 600;\">A Biblioteca te d\u00e1 a estrutura. Voc\u00ea coloca a sua voz.</p>",
+                "align": "center"
+              }
+            },
+            {
+              "id": "cta-final-spacer-2",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 35
+                }
+              }
+            },
+            {
+              "id": "cta-final-button",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "QUERO ASSINAR AGORA",
+                "link": {
+                  "url": "#pricing",
+                  "is_external": false,
+                  "nofollow": false
+                },
+                "align": "center",
+                "size": "lg",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 18
+                },
+                "typography_font_weight": "700",
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 1
+                },
+                "background_color": "#8B4513",
+                "button_text_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "50",
+                  "right": "50",
+                  "bottom": "50",
+                  "left": "50",
+                  "isLinked": true
+                },
+                "button_padding": {
+                  "unit": "px",
+                  "top": "22",
+                  "right": "50",
+                  "bottom": "22",
+                  "left": "50",
+                  "isLinked": false
+                },
+                "hover_color": "#FFFFFF",
+                "button_background_hover_color": "#5C4033",
+                "button_hover_box_shadow_box_shadow_type": "yes",
+                "button_hover_box_shadow_box_shadow": {
+                  "horizontal": 0,
+                  "vertical": 15,
+                  "blur": 40,
+                  "spread": 0,
+                  "color": "rgba(139, 69, 19, 0.5)"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-footer",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "content_width": {
+          "unit": "px",
+          "size": 1140
+        },
+        "background_background": "classic",
+        "background_color": "#2C1810",
+        "padding": {
+          "unit": "px",
+          "top": "40",
+          "right": "20",
+          "bottom": "40",
+          "left": "20",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "col-footer",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "footer-text",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style=\"color: #E8DFD0; font-size: 16px; text-align: center;\">D\u00favidas? Fale com a gente pelo Instagram <a href=\"https://instagram.com/izaedanilo\" style=\"color: #D2691E; text-decoration: none; font-weight: 600;\">@izaedanilo</a></p>",
+                "align": "center"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca de Conteudos - Preview</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: #2C1810;
+            line-height: 1.6;
+        }
+
+        /* Header Section */
+        .section-header {
+            background: #FDFBF7;
+            padding: 80px 20px;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+        }
+
+        .header-container {
+            max-width: 1140px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 45% 55%;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .header-image img {
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+
+        .header-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #8B4513, #D2691E);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 500;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+
+        .header-subtitle {
+            font-size: 22px;
+            color: #5C4033;
+            font-weight: 400;
+            line-height: 1.5;
+            margin-bottom: 20px;
+        }
+
+        .header-title {
+            font-size: 42px;
+            font-weight: 700;
+            line-height: 1.3;
+            color: #2C1810;
+            margin-bottom: 30px;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: #8B4513;
+            color: white;
+            padding: 18px 40px;
+            border-radius: 50px;
+            font-size: 16px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-decoration: none;
+            text-transform: uppercase;
+            transition: all 0.3s ease;
+        }
+
+        .cta-button:hover {
+            background: #5C4033;
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(139, 69, 19, 0.4);
+        }
+
+        /* Dor Section */
+        .section-dor {
+            background: #FFFFFF;
+            padding: 100px 20px;
+        }
+
+        .section-dor .container {
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .section-title {
+            font-size: 38px;
+            font-weight: 700;
+            line-height: 1.3;
+            margin-bottom: 30px;
+        }
+
+        .section-intro {
+            font-size: 18px;
+            color: #5C4033;
+            margin-bottom: 25px;
+        }
+
+        .pain-list {
+            list-style: none;
+            text-align: left;
+            max-width: 600px;
+            margin: 0 auto 40px;
+        }
+
+        .pain-list li {
+            font-size: 18px;
+            color: #5C4033;
+            padding: 10px 0 10px 30px;
+            position: relative;
+        }
+
+        .pain-list li::before {
+            content: "→";
+            position: absolute;
+            left: 0;
+            color: #8B4513;
+        }
+
+        .conclusion-text {
+            font-size: 20px;
+        }
+
+        .conclusion-text strong {
+            color: #2C1810;
+        }
+
+        .conclusion-text em {
+            color: #8B4513;
+        }
+
+        /* Autoridade Section */
+        .section-autoridade {
+            background: #F5F0E8;
+            padding: 100px 20px;
+        }
+
+        .autoridade-container {
+            max-width: 1140px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 45% 55%;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .autoridade-image img {
+            width: 100%;
+            border-radius: 20px;
+        }
+
+        .autoridade-content h2 {
+            font-size: 34px;
+            font-weight: 700;
+            line-height: 1.3;
+            margin-bottom: 20px;
+        }
+
+        .autoridade-content p {
+            font-size: 18px;
+            color: #5C4033;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+
+        .quote-block {
+            font-size: 20px;
+            color: #8B4513;
+            font-style: italic;
+            padding-left: 20px;
+            border-left: 3px solid #8B4513;
+            margin: 20px 0;
+        }
+
+        /* Diferencial Section */
+        .section-diferencial {
+            background: #2C1810;
+            padding: 100px 20px;
+        }
+
+        .section-diferencial .container {
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .section-diferencial h2 {
+            color: #FFFFFF;
+            font-size: 38px;
+            margin-bottom: 30px;
+        }
+
+        .section-diferencial p {
+            color: #E8DFD0;
+            font-size: 18px;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+
+        .highlight-box {
+            background: rgba(139, 69, 19, 0.3);
+            padding: 30px;
+            border-radius: 15px;
+            border-left: 4px solid #D2691E;
+            margin: 30px 0;
+            text-align: left;
+        }
+
+        .highlight-box p {
+            color: #FFFFFF;
+        }
+
+        .highlight-box .accent {
+            color: #D2691E;
+        }
+
+        .result-text {
+            color: #D2691E !important;
+            font-size: 26px !important;
+            font-weight: 600;
+        }
+
+        /* Beneficios Section */
+        .section-beneficios {
+            background: #FFFFFF;
+            padding: 100px 20px;
+        }
+
+        .section-beneficios .container {
+            max-width: 1140px;
+            margin: 0 auto;
+        }
+
+        .section-beneficios h2 {
+            text-align: center;
+            font-size: 38px;
+            margin-bottom: 50px;
+        }
+
+        .beneficios-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .beneficio-card {
+            background: #FDFBF7;
+            padding: 35px;
+            border-radius: 20px;
+            border: 1px solid #E8DFD0;
+        }
+
+        .beneficio-card h3 {
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .beneficio-card p {
+            font-size: 16px;
+            color: #5C4033;
+            line-height: 1.7;
+        }
+
+        .beneficio-card.highlight {
+            grid-column: span 2;
+            background: linear-gradient(135deg, #8B4513, #D2691E);
+            text-align: center;
+            border: none;
+        }
+
+        .beneficio-card.highlight h3,
+        .beneficio-card.highlight p {
+            color: #FFFFFF;
+        }
+
+        /* Bonus Section */
+        .section-bonus {
+            background: #F5F0E8;
+            padding: 100px 20px;
+        }
+
+        .section-bonus .container {
+            max-width: 1140px;
+            margin: 0 auto;
+        }
+
+        .section-bonus h2 {
+            text-align: center;
+            font-size: 38px;
+            margin-bottom: 50px;
+        }
+
+        .bonus-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .bonus-card {
+            background: #FFFFFF;
+            padding: 35px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        }
+
+        .bonus-card .emoji {
+            font-size: 30px;
+        }
+
+        .bonus-card h3 {
+            font-size: 20px;
+            font-weight: 700;
+            margin: 15px 0;
+        }
+
+        .bonus-card p {
+            font-size: 15px;
+            color: #5C4033;
+            line-height: 1.7;
+        }
+
+        /* Transformacao Section */
+        .section-transformacao {
+            background: #FDFBF7;
+            padding: 100px 20px;
+        }
+
+        .transformacao-container {
+            max-width: 1140px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 45% 55%;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .transformacao-image img {
+            width: 100%;
+            border-radius: 20px;
+        }
+
+        .transformacao-content h2 {
+            font-size: 38px;
+            font-weight: 700;
+            margin-bottom: 25px;
+        }
+
+        .transformacao-list {
+            list-style: none;
+        }
+
+        .transformacao-list li {
+            font-size: 18px;
+            color: #5C4033;
+            padding: 10px 0 10px 30px;
+            position: relative;
+            line-height: 1.6;
+        }
+
+        .transformacao-list li::before {
+            content: "→";
+            position: absolute;
+            left: 0;
+            color: #8B4513;
+        }
+
+        /* Para Quem Section */
+        .section-paraquem {
+            background: #FFFFFF;
+            padding: 100px 20px;
+        }
+
+        .paraquem-container {
+            max-width: 1140px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+        }
+
+        .paraquem-box {
+            padding: 40px;
+            border-radius: 20px;
+        }
+
+        .paraquem-box.yes {
+            background: #E8F5E9;
+        }
+
+        .paraquem-box.no {
+            background: #FFEBEE;
+        }
+
+        .paraquem-box h3 {
+            font-size: 26px;
+            font-weight: 700;
+            margin-bottom: 25px;
+        }
+
+        .paraquem-box ul {
+            list-style: none;
+        }
+
+        .paraquem-box li {
+            font-size: 16px;
+            color: #5C4033;
+            line-height: 1.8;
+            margin-bottom: 12px;
+            padding-left: 25px;
+            position: relative;
+        }
+
+        .paraquem-box.yes li::before {
+            content: "→";
+            position: absolute;
+            left: 0;
+            color: #4CAF50;
+        }
+
+        .paraquem-box.no li::before {
+            content: "→";
+            position: absolute;
+            left: 0;
+            color: #E53935;
+        }
+
+        /* Pricing Section */
+        .section-pricing {
+            background: #2C1810;
+            padding: 100px 20px;
+        }
+
+        .section-pricing .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .section-pricing h2 {
+            color: #FFFFFF;
+            font-size: 42px;
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: 55% 45%;
+            gap: 30px;
+            align-items: stretch;
+        }
+
+        .pricing-card {
+            padding: 40px;
+            border-radius: 25px;
+            height: 100%;
+        }
+
+        .pricing-card.anual {
+            background: linear-gradient(135deg, #8B4513, #D2691E);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .pricing-card.anual .badge {
+            position: absolute;
+            top: 20px;
+            right: -30px;
+            background: #FFD700;
+            color: #2C1810;
+            padding: 8px 40px;
+            font-size: 12px;
+            font-weight: 700;
+            transform: rotate(45deg);
+            text-transform: uppercase;
+        }
+
+        .pricing-card.mensal {
+            background: #FFFFFF;
+        }
+
+        .pricing-card h3 {
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .pricing-card.anual h3,
+        .pricing-card.anual .price-info,
+        .pricing-card.anual li {
+            color: #FFFFFF;
+        }
+
+        .pricing-card.mensal h3 {
+            color: #2C1810;
+        }
+
+        .price-box {
+            margin: 25px 0;
+        }
+
+        .price-box .price {
+            font-size: 48px;
+            font-weight: 700;
+        }
+
+        .pricing-card.anual .price {
+            color: #FFFFFF;
+        }
+
+        .pricing-card.mensal .price {
+            color: #2C1810;
+        }
+
+        .pricing-card.mensal .period {
+            color: #5C4033;
+            font-size: 18px;
+        }
+
+        .price-info {
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+
+        .pricing-card.anual .price-info {
+            color: #E8DFD0;
+        }
+
+        .pricing-list {
+            list-style: none;
+            margin-bottom: 30px;
+        }
+
+        .pricing-list li {
+            font-size: 15px;
+            line-height: 2;
+            padding-left: 25px;
+            position: relative;
+        }
+
+        .pricing-list li::before {
+            content: "→";
+            position: absolute;
+            left: 0;
+        }
+
+        .pricing-card.anual .pricing-list li.bonus {
+            color: #FFD700;
+        }
+
+        .pricing-card.mensal li {
+            color: #5C4033;
+        }
+
+        .pricing-card.mensal li::before {
+            color: #8B4513;
+        }
+
+        .pricing-button {
+            display: block;
+            text-align: center;
+            padding: 18px 30px;
+            border-radius: 50px;
+            font-size: 16px;
+            font-weight: 700;
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+        }
+
+        .pricing-card.anual .pricing-button {
+            background: #FFFFFF;
+            color: #8B4513;
+        }
+
+        .pricing-card.mensal .pricing-button {
+            background: #2C1810;
+            color: #FFFFFF;
+        }
+
+        /* Objecoes Section */
+        .section-objecao {
+            background: #FFFFFF;
+            padding: 80px 20px;
+        }
+
+        .section-objecao .container {
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .section-objecao h2 {
+            font-size: 34px;
+            font-weight: 700;
+            font-style: italic;
+            margin-bottom: 25px;
+        }
+
+        .section-objecao p {
+            font-size: 18px;
+            color: #5C4033;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+
+        .section-objecao .highlight-text {
+            color: #8B4513;
+            font-size: 20px;
+            font-weight: 600;
+        }
+
+        /* FAQ Section */
+        .section-faq {
+            background: #F5F0E8;
+            padding: 100px 20px;
+        }
+
+        .section-faq .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .section-faq h2 {
+            text-align: center;
+            font-size: 38px;
+            margin-bottom: 40px;
+        }
+
+        .faq-item {
+            background: #FFFFFF;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            overflow: hidden;
+        }
+
+        .faq-question {
+            padding: 20px 25px;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .faq-question::after {
+            content: "+";
+            font-size: 24px;
+            color: #8B4513;
+        }
+
+        .faq-answer {
+            padding: 0 25px 20px;
+            font-size: 16px;
+            color: #5C4033;
+            line-height: 1.7;
+            display: none;
+        }
+
+        .faq-item.active .faq-answer {
+            display: block;
+        }
+
+        .faq-item.active .faq-question::after {
+            content: "-";
+        }
+
+        /* CTA Final Section */
+        .section-cta-final {
+            background: #FDFBF7;
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        .section-cta-final .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .section-cta-final h2 {
+            font-size: 42px;
+            font-weight: 700;
+            line-height: 1.3;
+            margin-bottom: 20px;
+        }
+
+        .section-cta-final p {
+            font-size: 20px;
+            color: #5C4033;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+
+        .section-cta-final .accent {
+            color: #8B4513;
+            font-size: 22px;
+            font-weight: 600;
+        }
+
+        .section-cta-final .cta-button {
+            margin-top: 35px;
+            padding: 22px 50px;
+            font-size: 18px;
+        }
+
+        /* Footer */
+        .section-footer {
+            background: #2C1810;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .section-footer p {
+            color: #E8DFD0;
+            font-size: 16px;
+        }
+
+        .section-footer a {
+            color: #D2691E;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        /* Image Placeholder */
+        .image-placeholder {
+            background: linear-gradient(135deg, #E8DFD0, #D2691E);
+            width: 100%;
+            height: 400px;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #FFFFFF;
+            font-size: 18px;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-container,
+            .autoridade-container,
+            .transformacao-container,
+            .paraquem-container,
+            .pricing-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .beneficios-grid,
+            .bonus-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .beneficio-card.highlight {
+                grid-column: span 1;
+            }
+
+            .header-title {
+                font-size: 28px;
+            }
+
+            .section-title,
+            .section-pricing h2,
+            .section-cta-final h2 {
+                font-size: 28px;
+            }
+
+            .header-subtitle {
+                font-size: 18px;
+            }
+
+            .header-content {
+                text-align: center;
+            }
+
+            .header-badge {
+                display: block;
+                text-align: center;
+            }
+
+            .cta-button {
+                display: block;
+                text-align: center;
+            }
+
+            .pricing-card.anual {
+                order: -1;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <section class="section-header">
+        <div class="header-container">
+            <div class="header-image">
+                <div class="image-placeholder">
+                    [IMAGEM: Casal segurando tablet<br>com "Biblioteca de Conteudos"]
+                </div>
+            </div>
+            <div class="header-content">
+                <span class="header-badge">Assinatura mensal - cancele quando quiser</span>
+                <p class="header-subtitle">Conteudo estrategico escrito por quem entende de professor de idiomas. Adaptado por voce em minutos.</p>
+                <h1 class="header-title">A assinatura mensal com tudo que voce precisa pra criar conteudo que atrai aluno - sem perder horas no Canva nem parecer um robo do ChatGPT.</h1>
+                <a href="#pricing" class="cta-button">QUERO ASSINAR AGORA</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dor Section -->
+    <section class="section-dor">
+        <div class="container">
+            <h2 class="section-title">Voce estudou anos pra dar aula. Nao pra virar designer e redator nas horas vagas.</h2>
+            <p class="section-intro">Mas ai veio o Instagram. E junto com ele:</p>
+            <ul class="pain-list">
+                <li>A pressao de postar com frequencia</li>
+                <li>A culpa de ficar dias sem aparecer</li>
+                <li>As horas perdidas escolhendo fonte, cor, layout</li>
+                <li>O medo de parecer igual a todo mundo</li>
+                <li>O ChatGPT que ate ajuda, mas entrega aquele texto generico que poderia ser de qualquer um</li>
+            </ul>
+            <p class="conclusion-text">
+                <strong>Voce sabe dar aula. Nisso voce e excelente.</strong><br>
+                <em>O problema e que ninguem te ensinou a criar conteudo que atrai aluno.</em>
+            </p>
+        </div>
+    </section>
+
+    <!-- Autoridade Section -->
+    <section class="section-autoridade">
+        <div class="autoridade-container">
+            <div class="autoridade-image">
+                <div class="image-placeholder">
+                    [IMAGEM: Casal sentado na mesa]
+                </div>
+            </div>
+            <div class="autoridade-content">
+                <h2>A gente ja mentorou mais de 150 professores de idiomas.</h2>
+                <p>E ouviu de quase todos a mesma coisa:</p>
+                <p class="quote-block">"Eu sei dar aula. Mas quando sento pra criar conteudo, travo."</p>
+                <p><strong>A Biblioteca nasceu dessa dor.</strong></p>
+                <p>Nao somos uma agencia de marketing generica vendendo template.</p>
+                <p>Somos <strong>especialistas em professores de idiomas</strong> criando conteudo pra professores de idiomas.</p>
+                <p>Cada carrossel, cada gancho, cada exemplo - foi pensado pra realidade de quem ensina linguas, atrai alunos pelo Instagram e precisa se diferenciar num mar de perfis parecidos.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Diferencial Section -->
+    <section class="section-diferencial">
+        <div class="container">
+            <h2>Por que nao entregamos conteudo 100% pronto?</h2>
+            <p>Porque conteudo pronto pra copiar e colar e o que todo mundo ja faz.</p>
+            <p>E e por isso que o Instagram de professor de idiomas ta cheio de posts iguais - genericos, sem personalidade, que nao conectam com ninguem.</p>
+            <div class="highlight-box">
+                <p><strong>A Biblioteca te entrega conteudo semi-pronto:</strong> a estrutura estrategica que funciona, os ganchos que prendem atencao, a logica de persuasao que converte.</p>
+                <p class="accent">Voce adiciona o que nenhum template consegue fabricar: <em>sua historia, seu metodo, seus alunos.</em></p>
+            </div>
+            <p class="result-text">Resultado? Conteudo que parece autentico. Porque e.</p>
+        </div>
+    </section>
+
+    <!-- Beneficios Section -->
+    <section class="section-beneficios">
+        <div class="container">
+            <h2>Todo mes na sua Biblioteca:</h2>
+            <div class="beneficios-grid">
+                <div class="beneficio-card">
+                    <h3>8 Roteiros de Carrosseis Estrategicos</h3>
+                    <p>Escritos por especialistas que entendem a realidade de quem da aula de idiomas. A estrutura, os ganchos, a logica de persuasao - tudo pensado. Voce so adiciona seus exemplos.</p>
+                </div>
+                <div class="beneficio-card">
+                    <h3>Packs de Design Profissional no Canva</h3>
+                    <p>Criados por designers, nao por IA. Templates prontos pra voce adaptar com suas cores e fontes - fica com a sua cara em minutos. <strong>(Funciona no Canva gratuito.)</strong></p>
+                </div>
+                <div class="beneficio-card">
+                    <h3>Guias de Contextualizacao de Prompts</h3>
+                    <p>O segredo pra usar IA sem parecer robo. Te ensinamos a alimentar o ChatGPT com o contexto certo pra ele escrever no seu tom - nao no modo generico padrao.</p>
+                </div>
+                <div class="beneficio-card">
+                    <h3>Prompts Calibrados pra Cada Carrossel</h3>
+                    <p>Prontos pra usar. Ja com as instrucoes certas pra IA capturar sua voz e entregar texto que voce so revisa e posta.</p>
+                </div>
+                <div class="beneficio-card highlight">
+                    <h3>Conteudos Sazonais</h3>
+                    <p>Datas importantes, tendencias do momento, ganchos de timing - voce nao precisa ficar cacando ideia.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bonus Section -->
+    <section class="section-bonus">
+        <div class="container">
+            <h2>Bonus exclusivos pra assinantes:</h2>
+            <div class="bonus-grid">
+                <div class="bonus-card">
+                    <span class="emoji">🎁</span>
+                    <h3>Conteudos pra Fixados do Instagram</h3>
+                    <p>Os posts que ficam no topo do seu perfil precisam ser estrategicos. Voce recebe modelos prontos pra criar fixados que convertem visitante em seguidor - e seguidor em aluno.</p>
+                </div>
+                <div class="bonus-card">
+                    <span class="emoji">🎁</span>
+                    <h3>Conteudos pra Destaques</h3>
+                    <p>Capas + estrutura de conteudo pros seus destaques. Pra quem visita seu perfil entender em segundos quem voce e e como voce pode ajudar.</p>
+                </div>
+                <div class="bonus-card">
+                    <span class="emoji">🎁</span>
+                    <h3>Banco de Ganchos Virais</h3>
+                    <p>+50 ganchos de abertura testados pra carrosseis de professores de idiomas.</p>
+                </div>
+                <div class="bonus-card">
+                    <span class="emoji">🎁</span>
+                    <h3>Checklist Anti-IA</h3>
+                    <p>Lista de palavras e estruturas pra eliminar do seu texto antes de postar. Pra nunca mais parecer generico.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Transformacao Section -->
+    <section class="section-transformacao">
+        <div class="transformacao-container">
+            <div class="transformacao-image">
+                <div class="image-placeholder">
+                    [IMAGEM: Casal se abracando]
+                </div>
+            </div>
+            <div class="transformacao-content">
+                <h2>Imagine:</h2>
+                <ul class="transformacao-list">
+                    <li>Abrir o Canva ja sabendo exatamente o que postar</li>
+                    <li>Ter o roteiro pronto e so precisar encaixar seus exemplos</li>
+                    <li>Usar IA como assistente, nao como muleta</li>
+                    <li>Gastar 20 minutos por carrossel, nao 2 horas</li>
+                    <li>Postar conteudo que nenhum outro professor poderia ter escrito - porque veio de voce</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Para Quem Section -->
+    <section class="section-paraquem">
+        <div class="paraquem-container">
+            <div class="paraquem-box yes">
+                <h3>A Biblioteca e pra voce se:</h3>
+                <ul>
+                    <li>Da aula de idiomas (qualquer lingua) e usa o Instagram pra atrair alunos</li>
+                    <li>Perde tempo demais criando conteudo ou simplesmente nao cria</li>
+                    <li>Ja tentou usar ChatGPT mas o resultado ficou generico</li>
+                    <li>Quer estrutura e direcao, mas nao quer perder sua autenticidade</li>
+                    <li>Prefere investir energia em dar aula, nao em ser criador de conteudo</li>
+                </ul>
+            </div>
+            <div class="paraquem-box no">
+                <h3>A Biblioteca nao e pra voce se:</h3>
+                <ul>
+                    <li>Quer conteudo 100% pronto pra copiar e colar (nao e assim que funciona)</li>
+                    <li>Nao ta disposta a investir 20-30 minutos personalizando cada post</li>
+                    <li>Procura mentoria ou acompanhamento individual (isso e outro produto)</li>
+                    <li>Espera resultados sem colocar sua voz no conteudo</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section-pricing" id="pricing">
+        <div class="container">
+            <h2>Quanto custa?</h2>
+            <div class="pricing-grid">
+                <div class="pricing-card anual">
+                    <span class="badge">Recomendado</span>
+                    <h3>Assinatura Anual</h3>
+                    <div class="price-box">
+                        <span style="font-size: 20px;">12x de </span>
+                        <span class="price">R$ 197</span>
+                    </div>
+                    <p class="price-info">ou R$ 2.364 a vista</p>
+                    <ul class="pricing-list">
+                        <li>12 meses de acesso completo</li>
+                        <li>8 carrosseis novos todo mes</li>
+                        <li>Packs de design profissional</li>
+                        <li>Guias de contextualizacao de prompts</li>
+                        <li>Prompts de IA calibrados</li>
+                        <li>Conteudos sazonais</li>
+                        <li class="bonus">Bonus: Fixados + Destaques</li>
+                        <li class="bonus">Bonus: Banco de Ganchos</li>
+                        <li class="bonus">Bonus: Checklist Anti-IA</li>
+                        <li class="bonus" style="font-weight: 600;">Acesso ao acervo completo (meses anteriores)</li>
+                    </ul>
+                    <a href="#" class="pricing-button">ASSINAR PLANO ANUAL</a>
+                </div>
+                <div class="pricing-card mensal">
+                    <h3>Assinatura Mensal</h3>
+                    <div class="price-box">
+                        <span class="price">R$ 247</span>
+                        <span class="period">/mes</span>
+                    </div>
+                    <ul class="pricing-list">
+                        <li>Acesso mes a mes</li>
+                        <li>Tudo do plano anual</li>
+                        <li>Cancele quando quiser</li>
+                    </ul>
+                    <a href="#" class="pricing-button">ASSINAR PLANO MENSAL</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Objecao IA Section -->
+    <section class="section-objecao">
+        <div class="container">
+            <h2>"Mas eu ja uso ChatGPT..."</h2>
+            <p><strong>Usar ChatGPT e facil. Usar bem e outra historia.</strong></p>
+            <p>A maioria dos professores joga um comando generico e recebe um texto generico. Resultado: todo mundo postando a mesma coisa com palavras diferentes.</p>
+            <p>Na Biblioteca, voce aprende a <strong>contextualizar seus prompts</strong> - a dar pra IA as informacoes certas sobre voce, seu metodo, seus alunos, seu jeito de falar.</p>
+            <p class="highlight-text">Isso muda tudo.</p>
+            <p>O texto que sai nao e "um post sobre aprender ingles". E um post que <em>so voce</em> poderia ter escrito.</p>
+        </div>
+    </section>
+
+    <!-- Objecao Design Section -->
+    <section class="section-objecao" style="padding-top: 50px;">
+        <div class="container">
+            <h2>"E se eu nao sei mexer no Canva?"</h2>
+            <p>Nossos packs sao feitos por <strong>designers profissionais</strong>, mas pensados pra quem nao e designer.</p>
+            <p>Voce abre, troca o texto, ajusta as cores pro seu padrao se quiser, e pronto. <strong>15 minutos no maximo.</strong></p>
+            <p class="highlight-text">E funciona no Canva gratuito - nao precisa da versao Pro.</p>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section-faq">
+        <div class="container">
+            <h2>Perguntas Frequentes</h2>
+            <div class="faq-item active">
+                <div class="faq-question">Serve pra qualquer idioma?</div>
+                <div class="faq-answer">Sim. Os conteudos funcionam pra professores de ingles, espanhol, frances, italiano, alemao, portugues pra estrangeiros, libras... Qualquer lingua.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Preciso ter Canva Pro?</div>
+                <div class="faq-answer">Nao. Todos os templates funcionam na versao gratuita.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Recebo acesso aos meses anteriores?</div>
+                <div class="faq-answer">Sim. Quem assina o plano anual tem acesso ao acervo completo.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Posso cancelar quando quiser?</div>
+                <div class="faq-answer">Sim. No plano mensal, voce cancela a qualquer momento. No anual, voce tem acesso garantido pelos 12 meses.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">E curso ou mentoria?</div>
+                <div class="faq-answer">Nem um nem outro. E uma biblioteca de recursos praticos. Voce usa no seu ritmo, sem aulas pra assistir ou tarefas pra entregar.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">E se eu tiver duvidas?</div>
+                <div class="faq-answer">Pode mandar mensagem no Instagram que a gente responde.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Final Section -->
+    <section class="section-cta-final">
+        <div class="container">
+            <h2>Chega de sofrer pra criar conteudo.</h2>
+            <p>Voce tem aula pra dar, aluno pra atender, vida pra viver.</p>
+            <p class="accent">A Biblioteca te da a estrutura. Voce coloca a sua voz.</p>
+            <a href="#pricing" class="cta-button">QUERO ASSINAR AGORA</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <section class="section-footer">
+        <p>Duvidas? Fale com a gente pelo Instagram <a href="https://instagram.com/izaedanilo">@izaedanilo</a></p>
+    </section>
+
+    <script>
+        // FAQ Accordion
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const item = question.parentElement;
+                item.classList.toggle('active');
+            });
+        });
+    </script>
+</body>
+</html>
